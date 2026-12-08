@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL="https://github.com/Linxiaoyaa/adventure-helper/issues"
+
+[[mods]]
+modId="luomuqu_boss_damage"
+version="1.3.1"
+displayName="冒险助手 (Adventure Helper)"
+displayURL="https://github.com/Linxiaoyaa/adventure-helper"
+authors="Linxiaoyaa"
+displayTest="IGNORE_ALL_VERSION"
+description='''冒险助手 / Adventure Helper: Boss damage compatibility, optional monster information and conversion notifications, and survival teleport support for Nature's Compass and Explorer's Compass. Training dummies are excluded from damage conversion. Open Config for the usage guide and changelog, or use /adventurehelper.'''
+
+[[dependencies.luomuqu_boss_damage]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.luomuqu_boss_damage]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,11 @@
+/build/
+/.idea/
+/.vscode/
+*.iml
+*.class
+*.jar
+*.log
+*.jfr
+hs_err_pid*
+/.env
+/.env.*
