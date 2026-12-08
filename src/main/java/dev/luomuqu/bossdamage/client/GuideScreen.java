@@ -20,7 +20,7 @@ public final class GuideScreen extends Screen {
     private static final String KEY = "luomuqu_boss_damage.guide.";
     public enum Page {
         USAGE("usage", List.of("start", "damage", "hud", "compass", "config", "troubleshooting")),
-        CHANGELOG("changelog", List.of("v131", "v130", "v120", "v110", "v100"));
+        CHANGELOG("changelog", List.of("v132", "v131", "v130", "v120", "v110", "v100"));
 
         final String id;
         final List<String> sections;

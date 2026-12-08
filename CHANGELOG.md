@@ -1,5 +1,12 @@
 # 更新日志
 
+## 1.3.2 — 2026-12-08
+
+- 修复 Forge 启动时的致命异常：`ModLauncher service does not currently support retrieval of untransformed bytecode`。
+- Mixin 目标筛选改用 ModLauncher 支持的字节码读取方式；此前的 `getClassNode(name, false)` 会在 Mixin 准备阶段直接抛出异常。
+- 新增真实 Mixin 0.8.5 / ModLauncher 提供器兼容验证，复现旧异常并覆盖实体、两种指南针、无关类和缺失可选目标。
+- 更新游戏内更新日志及安装说明。1.3.0 / 1.3.1 用户应移除旧 JAR 后升级。
+
 ## 1.3.1 — 2026-12-08
 
 - 正式命名为 **冒险助手 / Adventure Helper**，作者 **Linxiaoyaa**。

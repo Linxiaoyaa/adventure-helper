@@ -45,5 +45,7 @@
   "luomuqu_boss_damage.hud.spell": "Spell damage",
   "luomuqu_boss_damage.hud.ranged": "Ranged damage",
   "luomuqu_boss_damage.guide.changelog.v131.title": "1.3.1 · Adventure Helper open-source release",
-  "luomuqu_boss_damage.guide.changelog.v131.body": "Named the mod Adventure Helper, authored by Linxiaoyaa, and released the source under the MIT License.\nAdded the /adventurehelper command while retaining /luomuquhelp.\nKept the existing mod ID and all three configuration files. Upgrade by replacing the old JAR."
+  "luomuqu_boss_damage.guide.changelog.v131.body": "Named the mod Adventure Helper, authored by Linxiaoyaa, and released the source under the MIT License.\nAdded the /adventurehelper command while retaining /luomuquhelp.\nKept the existing mod ID and all three configuration files. Upgrade by replacing the old JAR.",
+  "luomuqu_boss_damage.guide.changelog.v132.title": "1.3.2 · Fix Forge startup crash",
+  "luomuqu_boss_damage.guide.changelog.v132.body": "Fixed startup failure with \"ModLauncher service does not currently support retrieval of untransformed bytecode\".\nSwitched to the supported target bytecode API and added verification using the actual Mixin / ModLauncher provider."
 }

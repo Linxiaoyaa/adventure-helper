@@ -31,6 +31,7 @@ $relative = @(
     'net/minecraftforge/eventbus/6.0.5/eventbus-6.0.5.jar',
     'net/minecraftforge/mergetool/1.1.5/mergetool-1.1.5-api.jar',
     'org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar',
+    'cpw/mods/modlauncher/10.0.9/modlauncher-10.0.9.jar',
     'org/ow2/asm/asm/9.7.1/asm-9.7.1.jar',
     'org/ow2/asm/asm-tree/9.7.1/asm-tree-9.7.1.jar',
     'org/ow2/asm/asm-analysis/9.7.1/asm-analysis-9.7.1.jar',
@@ -78,6 +79,8 @@ $tests = @(Get-ChildItem -LiteralPath (Join-Path $root 'src/test/java') -Filter 
 Copy-Item -Path (Join-Path $root 'src/test/resources/*') -Destination $toolClasses -Recurse
 & $javac '-J-Dfile.encoding=UTF-8' --release 17 -encoding UTF-8 -proc:none -cp "$classes;$classpath" -d $toolClasses @tests
 if ($LASTEXITCODE -ne 0) { throw 'Focused test compilation failed' }
+& $java -cp "$toolClasses;$classes;$classpath" dev.luomuqu.bossdamage.transform.MixinPluginCompatibilityTest $minecraftJar $mods
+if ($LASTEXITCODE -ne 0) { throw 'Mixin/ModLauncher compatibility verification failed' }
 & $java -cp "$toolClasses;$classes;$classpath" dev.luomuqu.bossdamage.DamageCompatibilityTest $minecraftJar $mods (Join-Path $output 'damage-targets.tsv')
 if ($LASTEXITCODE -ne 0) { throw 'Focused verification failed' }
 & $java -cp "$toolClasses;$classes;$classpath" dev.luomuqu.bossdamage.HudBehaviorTest $output

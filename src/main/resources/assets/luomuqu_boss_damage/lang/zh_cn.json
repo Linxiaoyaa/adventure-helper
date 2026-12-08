@@ -45,5 +45,7 @@
   "luomuqu_boss_damage.hud.spell": "法术伤害",
   "luomuqu_boss_damage.hud.ranged": "远程伤害",
   "luomuqu_boss_damage.guide.changelog.v131.title": "1.3.1 · 冒险助手开源版",
-  "luomuqu_boss_damage.guide.changelog.v131.body": "模组正式命名为“冒险助手（Adventure Helper）”，作者为 Linxiaoyaa，采用 MIT 许可证开源。\n新增 /adventurehelper 帮助命令，旧的 /luomuquhelp 命令继续可用。\n保留原有模组 ID 和三份配置文件，升级时替换旧 JAR 即可。"
+  "luomuqu_boss_damage.guide.changelog.v131.body": "模组正式命名为“冒险助手（Adventure Helper）”，作者为 Linxiaoyaa，采用 MIT 许可证开源。\n新增 /adventurehelper 帮助命令，旧的 /luomuquhelp 命令继续可用。\n保留原有模组 ID 和三份配置文件，升级时替换旧 JAR 即可。",
+  "luomuqu_boss_damage.guide.changelog.v132.title": "1.3.2 · 修复 Forge 启动崩溃",
+  "luomuqu_boss_damage.guide.changelog.v132.body": "修复加载模组时出现“ModLauncher service does not currently support retrieval of untransformed bytecode”并退出的问题。\n改用 Forge 支持的目标字节码读取方式，并增加基于实际 Mixin / ModLauncher 接口的兼容验证。"
 }
